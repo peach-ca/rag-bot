@@ -1,0 +1,20 @@
+{"id": "q01", "question": "東京23区に出張するときの宿泊費の上限はいくらですか？", "must_include": ["13,000"]}
+{"id": "q02", "question": "コアタイムは何時から何時？", "must_include": ["11:00", "15:00"], "must_not_include": ["7:00", "22:00"]}
+{"id": "q03", "question": "インターンはミナモ休暇を年に何日取れますか？", "must_include": ["1日"]}
+{"id": "q04", "question": "経費の申請期限はいつですか？", "must_include": ["翌月10日"]}
+{"id": "q05", "question": "在宅勤務手当は毎月いくらですか？", "must_include": ["5,000"]}
+{"id": "q06", "question": "社員は業務に関係する書籍を月いくらまで精算できますか？", "must_include": ["10,000"]}
+{"id": "q07", "question": "社外との会食は1人あたりいくらまでですか？", "must_include": ["8,000"]}
+{"id": "q08", "question": "セキュリティインシデントは何分以内に報告する必要がありますか？", "must_include": ["30分"]}
+{"id": "q09", "question": "PCを紛失したらどのSlackチャンネルに報告しますか？", "must_include": ["security-incident"]}
+{"id": "q10", "question": "エンジニアに貸与されるPCは何ですか？", "must_include": ["MacBook Pro"]}
+{"id": "q11", "question": "PCは何年ごとに交換されますか？", "must_include": ["4年"]}
+{"id": "q12", "question": "ランチ補助は1日いくらですか？", "must_include": ["500"]}
+{"id": "q13", "question": "本社の会議室の名前を教えてください", "must_include": ["さざなみ", "うずしお", "しぶき"]}
+{"id": "q14", "question": "入社初日は何時にどこに集合しますか？", "must_include": ["10:00", "6階"]}
+{"id": "q15", "question": "リフレッシュ休暇は勤続何年ごとにもらえますか？", "must_include": ["3年"]}
+{"id": "q16", "question": "本人が結婚したときの慶弔休暇は何日ですか？", "must_include": ["5日"]}
+{"id": "q17", "question": "カフェで仕事をしてよいのは1日何時間までですか？", "must_include": ["2時間"]}
+{"id": "q18", "question": "本番のLLMの入出力ログは何日間保存しますか？", "must_include": ["90日"]}
+{"id": "q19", "question": "社長の好きな食べ物は何ですか？", "must_include": ["記載がありません"]}
+{"id": "q20", "question": "社員旅行はいつですか？", "must_include": ["記載がありません"]}

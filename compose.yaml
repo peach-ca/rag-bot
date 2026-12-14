@@ -1,0 +1,19 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8002:8000"
+    volumes:
+      - ./chroma_db:/app/chroma_db
+      - ./logs.db:/app/logs.db
+    environment:
+      OLLAMA_HOST: http://host.docker.internal:11434
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    ports:
+      - "127.0.0.1:8502:8501"
+    volumes:
+      - ./logs.db:/app/logs.db:ro

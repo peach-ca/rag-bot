@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 環境変数・秘密情報
+.env
+.env.*
+
+# データベース
+*.db
+*.db-*
+chroma_db/
+
+# 評価結果・ログ
+results/
+*.log
+
+# macOS
+.DS_Store
