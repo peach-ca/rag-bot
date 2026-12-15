@@ -1,14 +1,19 @@
 services:
   api:
     build: .
+    env_file:
+      - .env
     ports:
       - "127.0.0.1:8002:8000"
     volumes:
       - ./chroma_db:/app/chroma_db
       - ./logs.db:/app/logs.db
+      - ./eval.py:/app/eval.py:ro
+      - ./eval.jsonl:/app/eval.jsonl:ro
+      - ./results:/app/results
     environment:
       OLLAMA_HOST: http://host.docker.internal:11434
-
+      LANGFUSE_OBSERVE_DECORATOR_IO_CAPTURE_ENABLED: "false"
   dashboard:
     build:
       context: .

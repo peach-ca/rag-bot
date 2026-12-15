@@ -7,6 +7,11 @@ def norm(s):
     return s.replace(",", "").replace(" ", "")
 
 cases = [json.loads(l) for l in open("eval.jsonl", encoding="utf-8") if l.strip()]
+# ウォームアップ（評価対象外）
+print(f"モデル: {CHAT_MODEL}")
+print("ウォームアップ中...")
+answer("こんにちは")
+print("ウォームアップ完了")
 results, passed = [], 0
 for c in cases:
     r = answer(c["question"])
